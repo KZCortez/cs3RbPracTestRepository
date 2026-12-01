@@ -1,0 +1,5 @@
+Enrique, Blisse Allefra
+
+Abstraction: Hiding the full internal systems and only showing what is necessary
+to help with organization, cleanliness and efficiency of the code
+
