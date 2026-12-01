@@ -1,0 +1,3 @@
+bianca maglente 
+
+abstraction in OOP means to disregard of unimportant details and focus on the important and relevant one 
