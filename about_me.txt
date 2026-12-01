@@ -1,0 +1,6 @@
+about_me.txt
+
+Hezekiah C. Gatela
+
+Abstraction is when abc o algo
+abstraction is when abstract class have one method that EVERY child class has to add their version on it o algo
