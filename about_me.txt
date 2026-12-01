@@ -1,0 +1,3 @@
+Allaina Marie A. Elardo
+
+Abstraction is disregarding unecessary details to create a much simpler and efficient code.
