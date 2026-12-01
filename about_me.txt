@@ -1,0 +1,3 @@
+Full Name: Gabriel Aaron Loyola Alve
+Abstraction is one of the four core pilars in OOP (Object-oriented Programming) that involves 'simplfication' of methods by enforcing
+child classes of an abstract class to have the abstract methods with the exact name.
