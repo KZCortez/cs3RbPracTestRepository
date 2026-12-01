@@ -1,0 +1,3 @@
+Duane Rainer C. Macayan
+
+Abstaraction is basically a thing that helps make your code readable, presentable, and efficient.
